@@ -1,0 +1,5 @@
+inspection_id,deployment_id,camera_code,inspection_date,monitoring_team,monitoring_results,notes,active
+SYN-I-01,SYN-D-01,PNA01,2026-04-20,Demo camera team,Synthetic detections recorded in child rows,,true
+SYN-I-02,SYN-D-02,PNA02,2026-04-20,Demo camera team,Synthetic detections recorded in child rows,,true
+SYN-I-03,SYN-D-01,PNA01,2026-05-20,Demo camera team,Synthetic detections recorded in child rows,,true
+SYN-I-04,SYN-D-02,PNA02,2026-05-20,Demo camera team,Synthetic detections recorded in child rows,,true

@@ -1,0 +1,7 @@
+{
+  "clean_records": 29,
+  "clean_issues": 0,
+  "invalid_records": 1,
+  "invalid_issues": 5,
+  "scope": "Python synthetic fixture checks. VBA validation and exports require the installed project."
+}

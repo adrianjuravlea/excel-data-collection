@@ -1,0 +1,9 @@
+camera_species_id,inspection_id,species_code,species_other,individual_count,active
+SYN-C-01-1,SYN-I-01,UA,,1,true
+SYN-C-01-2,SYN-I-01,CC,,2,true
+SYN-C-02-1,SYN-I-02,UA,,1,true
+SYN-C-02-2,SYN-I-02,VV,,2,true
+SYN-C-03-1,SYN-I-03,UA,,1,true
+SYN-C-03-2,SYN-I-03,CC,,2,true
+SYN-C-04-1,SYN-I-04,UA,,1,true
+SYN-C-04-2,SYN-I-04,VV,,2,true

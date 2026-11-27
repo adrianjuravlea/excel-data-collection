@@ -1,0 +1,6 @@
+record_type,record_id,rule,severity,field,message,sheet_row
+FIELD_OBSERVATIONS,SYN-BAD-01,REFERENCE,ERROR,session_id,Unknown code or parent ID,4
+FIELD_OBSERVATIONS,SYN-BAD-01,REQUIRED,ERROR,gps_point_code,Required value is missing,4
+FIELD_OBSERVATIONS,SYN-BAD-01,NUMBER,ERROR,individual_count,Expected a nonnegative number,4
+FIELD_OBSERVATIONS,SYN-BAD-01,MEASUREMENT,ERROR,front_length_cm,Expected a positive multiple of 0.5 cm,4
+FIELD_OBSERVATIONS,SYN-BAD-01,COORDINATE,ERROR,coordinate_n / coordinate_e,Coordinate pair is outside the selected format,4

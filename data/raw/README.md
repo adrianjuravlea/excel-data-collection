@@ -1,0 +1,5 @@
+# Original field questionnaire
+
+The source is the Romanian 2021 mammal field monitoring and camera-trap observation instrument, supplied as `Fise teren carnivore Apuseni 2021.doc`. It covers the Apuseni and Buteasa monitoring context and has two blank instruments with field headings, controlled codes, methods and periodic camera checks. The later XLSM is an independently implemented portfolio demonstration with synthetic records.
+
+The local copy has SHA-256 `c2c57ec12c205efec661910e2d3a0f07178c9a40553e24e10c83c04dde57c67e`, matching the supplied file. Word’s read-only inspection found two tables and no comments, tracked changes, hidden text or custom document properties. Visible content gives general protected-area context without completed sightings, named observers or precise species locations. No ownership or redistribution permission was established. Keep the original DOC local. The synthetic workbook is the demonstrable instrument. The MIT licence covers original code and documentation.

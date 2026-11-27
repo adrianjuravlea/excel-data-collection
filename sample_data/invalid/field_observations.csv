@@ -1,0 +1,2 @@
+observation_id,session_id,species_code,species_other,presence_code,presence_other,gps_point_code,coordinate_format,coordinate_crs,coordinate_n,coordinate_e,habitat_code,individual_count,sex_age_code,sex_age_count,track_age_code,front_length_cm,front_width_cm,hind_length_cm,hind_width_cm,substrate_code,notes,active
+SYN-BAD-01,MISSING,UA,,U,,,Decimal degrees,Fictional local grid,10015,20020,MM,-1,,,,7.3,4.5,,,No,Synthetic observation,true

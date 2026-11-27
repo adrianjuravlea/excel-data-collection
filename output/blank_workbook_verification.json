@@ -1,0 +1,24 @@
+{
+  "excel_version": "16.0",
+  "file_format": 52.0,
+  "worksheets": 22,
+  "table_records": {
+    "SURVEY_SESSIONS": 0,
+    "FIELD_OBSERVATIONS": 0,
+    "CAMERA_DEPLOYMENTS": 0,
+    "CAMERA_INSPECTIONS": 0,
+    "CAMERA_SPECIES": 0,
+    "CAMERA_DISTURBANCES": 0
+  },
+  "dashboard_counts": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "vba_project_present": false,
+  "vba_smoke_test": "not executed"
+}

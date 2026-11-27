@@ -1,0 +1,518 @@
+{
+  "SURVEY_SESSIONS": [
+    {
+      "field": "session_id",
+      "label": "Survey ID",
+      "type": "id",
+      "required": ""
+    },
+    {
+      "field": "plot_code",
+      "label": "Plot code",
+      "type": "text",
+      "required": "source"
+    },
+    {
+      "field": "general_area",
+      "label": "General area",
+      "type": "text",
+      "required": "source"
+    },
+    {
+      "field": "survey_date",
+      "label": "Survey date",
+      "type": "date",
+      "required": "source"
+    },
+    {
+      "field": "gps_device_code",
+      "label": "GPS device code",
+      "type": "text",
+      "required": "source"
+    },
+    {
+      "field": "observers",
+      "label": "Observers",
+      "type": "text",
+      "required": "source"
+    },
+    {
+      "field": "specialist",
+      "label": "Specialist",
+      "type": "text",
+      "required": "source"
+    },
+    {
+      "field": "weather_clear",
+      "label": "Clear",
+      "type": "bool",
+      "required": ""
+    },
+    {
+      "field": "weather_cloudy",
+      "label": "Cloudy",
+      "type": "bool",
+      "required": ""
+    },
+    {
+      "field": "weather_wind",
+      "label": "Wind",
+      "type": "bool",
+      "required": ""
+    },
+    {
+      "field": "weather_rain",
+      "label": "Rain",
+      "type": "bool",
+      "required": ""
+    },
+    {
+      "field": "weather_snow",
+      "label": "Snow",
+      "type": "bool",
+      "required": ""
+    },
+    {
+      "field": "weather_duration",
+      "label": "Weather duration",
+      "type": "nonneg",
+      "required": ""
+    },
+    {
+      "field": "weather_duration_unit",
+      "label": "Duration unit",
+      "type": "Days,Hours",
+      "required": ""
+    },
+    {
+      "field": "snow_depth_cm",
+      "label": "Snow depth (cm)",
+      "type": "nonneg",
+      "required": ""
+    },
+    {
+      "field": "notes",
+      "label": "General observations",
+      "type": "memo",
+      "required": ""
+    },
+    {
+      "field": "assessed_ua",
+      "label": "Assessed bears",
+      "type": "integer",
+      "required": ""
+    },
+    {
+      "field": "assessed_cl",
+      "label": "Assessed wolves",
+      "type": "integer",
+      "required": ""
+    },
+    {
+      "field": "assessed_ll",
+      "label": "Assessed lynx",
+      "type": "integer",
+      "required": ""
+    },
+    {
+      "field": "assessed_rr",
+      "label": "Assessed chamois",
+      "type": "integer",
+      "required": ""
+    },
+    {
+      "field": "assessed_ce",
+      "label": "Assessed red deer",
+      "type": "integer",
+      "required": ""
+    },
+    {
+      "field": "assessed_cc",
+      "label": "Assessed roe deer",
+      "type": "integer",
+      "required": ""
+    },
+    {
+      "field": "assessed_ss",
+      "label": "Assessed wild boar",
+      "type": "integer",
+      "required": ""
+    },
+    {
+      "field": "assessed_other",
+      "label": "Other assessed species",
+      "type": "memo",
+      "required": ""
+    },
+    {
+      "field": "active",
+      "label": "Active",
+      "type": "bool",
+      "required": "system"
+    }
+  ],
+  "FIELD_OBSERVATIONS": [
+    {
+      "field": "observation_id",
+      "label": "Observation ID",
+      "type": "id",
+      "required": ""
+    },
+    {
+      "field": "session_id",
+      "label": "Survey ID",
+      "type": "ref/SURVEY_SESSIONS",
+      "required": "system"
+    },
+    {
+      "field": "species_code",
+      "label": "Species",
+      "type": "ref/FIELD_SPECIES",
+      "required": "source"
+    },
+    {
+      "field": "species_other",
+      "label": "Other species description",
+      "type": "text",
+      "required": ""
+    },
+    {
+      "field": "presence_code",
+      "label": "Presence indicator",
+      "type": "ref/LOOKUP_PRESENCE",
+      "required": "source"
+    },
+    {
+      "field": "presence_other",
+      "label": "Other presence description",
+      "type": "text",
+      "required": ""
+    },
+    {
+      "field": "gps_point_code",
+      "label": "GPS point code",
+      "type": "text",
+      "required": "source"
+    },
+    {
+      "field": "coordinate_format",
+      "label": "Coordinate format",
+      "type": "Decimal degrees,Projected,Unspecified",
+      "required": "system"
+    },
+    {
+      "field": "coordinate_crs",
+      "label": "Coordinate reference system",
+      "type": "text",
+      "required": ""
+    },
+    {
+      "field": "coordinate_n",
+      "label": "N coordinate",
+      "type": "coord",
+      "required": "source"
+    },
+    {
+      "field": "coordinate_e",
+      "label": "E coordinate",
+      "type": "coord",
+      "required": "source"
+    },
+    {
+      "field": "habitat_code",
+      "label": "Habitat",
+      "type": "ref/LOOKUP_HABITAT",
+      "required": "source"
+    },
+    {
+      "field": "individual_count",
+      "label": "Reported individuals",
+      "type": "integer",
+      "required": "source"
+    },
+    {
+      "field": "sex_age_code",
+      "label": "Sex or age",
+      "type": "ref/LOOKUP_SEX_AGE",
+      "required": ""
+    },
+    {
+      "field": "sex_age_count",
+      "label": "Sex or age count",
+      "type": "integer",
+      "required": ""
+    },
+    {
+      "field": "track_age_code",
+      "label": "Estimated track age",
+      "type": "ref/LOOKUP_TRACK_AGE",
+      "required": ""
+    },
+    {
+      "field": "front_length_cm",
+      "label": "Front paw length (cm)",
+      "type": "half",
+      "required": ""
+    },
+    {
+      "field": "front_width_cm",
+      "label": "Front paw width (cm)",
+      "type": "half",
+      "required": ""
+    },
+    {
+      "field": "hind_length_cm",
+      "label": "Hind paw length (cm)",
+      "type": "half",
+      "required": ""
+    },
+    {
+      "field": "hind_width_cm",
+      "label": "Hind paw width (cm)",
+      "type": "half",
+      "required": ""
+    },
+    {
+      "field": "substrate_code",
+      "label": "Substrate",
+      "type": "ref/LOOKUP_SUBSTRATE",
+      "required": "source"
+    },
+    {
+      "field": "notes",
+      "label": "Observation notes",
+      "type": "memo",
+      "required": ""
+    },
+    {
+      "field": "active",
+      "label": "Active",
+      "type": "bool",
+      "required": "system"
+    }
+  ],
+  "CAMERA_DEPLOYMENTS": [
+    {
+      "field": "deployment_id",
+      "label": "Deployment ID",
+      "type": "id",
+      "required": ""
+    },
+    {
+      "field": "camera_code",
+      "label": "Camera code",
+      "type": "ref/LOOKUP_CAMERAS",
+      "required": "system"
+    },
+    {
+      "field": "camera_number",
+      "label": "Camera number",
+      "type": "text",
+      "required": ""
+    },
+    {
+      "field": "plot_code",
+      "label": "Plot code",
+      "type": "text",
+      "required": "system"
+    },
+    {
+      "field": "location",
+      "label": "Location",
+      "type": "text",
+      "required": ""
+    },
+    {
+      "field": "coordinate_format",
+      "label": "Coordinate format",
+      "type": "Decimal degrees,Projected,Unspecified",
+      "required": ""
+    },
+    {
+      "field": "coordinate_crs",
+      "label": "Coordinate reference system",
+      "type": "text",
+      "required": ""
+    },
+    {
+      "field": "coordinate_n",
+      "label": "N coordinate",
+      "type": "coord",
+      "required": ""
+    },
+    {
+      "field": "coordinate_e",
+      "label": "E coordinate",
+      "type": "coord",
+      "required": ""
+    },
+    {
+      "field": "installation_date",
+      "label": "Installation date",
+      "type": "date",
+      "required": "system"
+    },
+    {
+      "field": "monitoring_period",
+      "label": "Monitoring period as recorded",
+      "type": "text",
+      "required": ""
+    },
+    {
+      "field": "monitoring_start",
+      "label": "Monitoring start",
+      "type": "date",
+      "required": ""
+    },
+    {
+      "field": "monitoring_end",
+      "label": "Monitoring end",
+      "type": "date",
+      "required": ""
+    },
+    {
+      "field": "monitoring_team",
+      "label": "Monitoring team",
+      "type": "text",
+      "required": ""
+    },
+    {
+      "field": "notes",
+      "label": "Additional information",
+      "type": "memo",
+      "required": ""
+    },
+    {
+      "field": "active",
+      "label": "Active",
+      "type": "bool",
+      "required": "system"
+    }
+  ],
+  "CAMERA_INSPECTIONS": [
+    {
+      "field": "inspection_id",
+      "label": "Inspection ID",
+      "type": "id",
+      "required": ""
+    },
+    {
+      "field": "deployment_id",
+      "label": "Deployment ID",
+      "type": "ref/CAMERA_DEPLOYMENTS",
+      "required": "system"
+    },
+    {
+      "field": "camera_code",
+      "label": "Camera code",
+      "type": "ref/LOOKUP_CAMERAS",
+      "required": "system"
+    },
+    {
+      "field": "inspection_date",
+      "label": "Inspection date",
+      "type": "date",
+      "required": "system"
+    },
+    {
+      "field": "monitoring_team",
+      "label": "Observer or monitoring team",
+      "type": "text",
+      "required": ""
+    },
+    {
+      "field": "monitoring_results",
+      "label": "Monitoring results",
+      "type": "memo",
+      "required": ""
+    },
+    {
+      "field": "notes",
+      "label": "Additional observations",
+      "type": "memo",
+      "required": ""
+    },
+    {
+      "field": "active",
+      "label": "Active",
+      "type": "bool",
+      "required": "system"
+    }
+  ],
+  "CAMERA_SPECIES": [
+    {
+      "field": "camera_species_id",
+      "label": "Species record ID",
+      "type": "id",
+      "required": ""
+    },
+    {
+      "field": "inspection_id",
+      "label": "Inspection ID",
+      "type": "ref/CAMERA_INSPECTIONS",
+      "required": "system"
+    },
+    {
+      "field": "species_code",
+      "label": "Species",
+      "type": "ref/CAMERA_SPECIES_CODES",
+      "required": "system"
+    },
+    {
+      "field": "species_other",
+      "label": "Other species description",
+      "type": "text",
+      "required": ""
+    },
+    {
+      "field": "individual_count",
+      "label": "Reported individuals",
+      "type": "integer",
+      "required": "system"
+    },
+    {
+      "field": "active",
+      "label": "Active",
+      "type": "bool",
+      "required": "system"
+    }
+  ],
+  "CAMERA_DISTURBANCES": [
+    {
+      "field": "disturbance_id",
+      "label": "Disturbance ID",
+      "type": "id",
+      "required": ""
+    },
+    {
+      "field": "inspection_id",
+      "label": "Inspection ID",
+      "type": "ref/CAMERA_INSPECTIONS",
+      "required": "system"
+    },
+    {
+      "field": "disturbance_code",
+      "label": "Disturbance",
+      "type": "ref/LOOKUP_DISTURBANCES",
+      "required": "system"
+    },
+    {
+      "field": "disturbance_other",
+      "label": "Other disturbance description",
+      "type": "text",
+      "required": ""
+    },
+    {
+      "field": "notes",
+      "label": "Disturbance notes",
+      "type": "memo",
+      "required": ""
+    },
+    {
+      "field": "active",
+      "label": "Active",
+      "type": "bool",
+      "required": "system"
+    }
+  ]
+}

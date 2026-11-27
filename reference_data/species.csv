@@ -1,0 +1,11 @@
+code,label_ro,label_en,scope
+"UA","Urs","Brown bear","both"
+"CL","Lup","Wolf","both"
+"LL","Râs","Eurasian lynx","both"
+"CE","Cerb / cerb carpatin","Red deer","both"
+"CC","Caprior / căprior","Roe deer","both"
+"RR","Capra negară / capra neagră","Chamois","both"
+"SS","Mistret / mistreț","Wild boar","both"
+"CMU","Cocos de munte","Western capercaillie","field"
+"VV","vulpe","Fox","camera"
+"OTHER","alte specii","Other species","both"

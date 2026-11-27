@@ -1,0 +1,7 @@
+disturbance_id,inspection_id,disturbance_code,disturbance_other,notes,active
+SYN-T-01-1,SYN-I-01,DOGS,,Synthetic disturbance,true
+SYN-T-01-2,SYN-I-01,ATV,,Synthetic disturbance,true
+SYN-T-02-1,SYN-I-02,TOURISTS,,Synthetic disturbance,true
+SYN-T-03-1,SYN-I-03,DOGS,,Synthetic disturbance,true
+SYN-T-03-2,SYN-I-03,ATV,,Synthetic disturbance,true
+SYN-T-04-1,SYN-I-04,TOURISTS,,Synthetic disturbance,true

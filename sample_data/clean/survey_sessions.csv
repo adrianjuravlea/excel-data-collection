@@ -1,0 +1,4 @@
+session_id,plot_code,general_area,survey_date,gps_device_code,observers,specialist,weather_clear,weather_cloudy,weather_wind,weather_rain,weather_snow,weather_duration,weather_duration_unit,snow_depth_cm,notes,assessed_ua,assessed_cl,assessed_ll,assessed_rr,assessed_ce,assessed_cc,assessed_ss,assessed_other,active
+SYN-S-01,DEMO-01,Fictional survey area,2026-04-12,DEMO-GPS,Observer A and Observer B,Demo specialist,true,false,false,false,false,,,,Synthetic field exercise,1,,,,,,,,true
+SYN-S-02,DEMO-02,Fictional survey area,2026-05-12,DEMO-GPS,Observer A and Observer B,Demo specialist,true,true,false,false,true,,,4,Synthetic field exercise,,,,,,,,,true
+SYN-S-03,DEMO-03,Fictional survey area,2026-06-12,DEMO-GPS,Observer A and Observer B,Demo specialist,true,false,false,false,false,,,,Synthetic field exercise,,,,,,,,,true

@@ -1,0 +1,3 @@
+deployment_id,camera_code,camera_number,plot_code,location,coordinate_format,coordinate_crs,coordinate_n,coordinate_e,installation_date,monitoring_period,monitoring_start,monitoring_end,monitoring_team,notes,active
+SYN-D-01,PNA01,1,DEMO-01,Fictional camera location,Projected,Fictional local grid,10030,20030,2026-04-01,,2026-04-01,2026-07-01,Demo camera team,,true
+SYN-D-02,PNA02,2,DEMO-02,Fictional camera location,Projected,Fictional local grid,10060,20060,2026-04-01,,2026-04-01,2026-07-01,Demo camera team,,true

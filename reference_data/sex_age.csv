@@ -1,0 +1,10 @@
+code,label_ro,label_en
+"M","Mascul","Male"
+"F","Femela","Female"
+"T","tineret","Juvenile"
+"P","pui","Young offspring"
+"FP","femela cu pui","Female with offspring"
+"HA","haitic","Pack"
+"VI","vitel","Calf"
+"IE","ied","Kid"
+"N","necunoscut","Unknown"

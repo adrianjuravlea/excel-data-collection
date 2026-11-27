@@ -1,0 +1,4 @@
+code,label_ro,label_en
+"LT12","1/2 zile (< 12 ore)","Less than 12 hours"
+"H12_24","1 zi (12-24 ore)","12 to 24 hours"
+"GT24",">1 zi (>24 ore)","More than 24 hours"
